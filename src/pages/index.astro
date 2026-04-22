@@ -1,0 +1,755 @@
+---
+import "../styles/global.css";
+
+const siteUrl = "https://academiaeudalioarriaga.com"; // TODO: actualiza con tu dominio real
+
+const schemaOrg = {
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "name": "Academia de Delanteros Eudalio Arriaga",
+  "alternateName": "Academia Eudalio Arriaga",
+  "description": "Escuela especializada en la formación técnica de delanteros, extremos y segundas puntas de fútbol en Colombia.",
+  "sport": "Fútbol",
+  "url": siteUrl,
+  "logo": `${siteUrl}/favicon.svg`,
+  "foundingDate": "2026",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+573507803082",
+    "contactType": "admissions",
+    "availableLanguage": "Spanish"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Colombia"
+  }
+};
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- ── SEO Principal ── -->
+    <title>Academia de Delanteros Eudalio Arriaga | Escuela de Goleadores en Colombia</title>
+    <meta name="description" content="Academia de Delanteros Eudalio Arriaga — Escuela especializada en delanteros, extremos y segundas puntas en Colombia. Aprende a definir, mejora tu técnica y únete a la élite goleadora." />
+    <meta name="keywords" content="academia de fútbol Colombia, academia de delanteros, escuela de fútbol, Eudalio Arriaga, aprender a definir fútbol, delantero centro, extremo fútbol, segunda punta, goleadores Colombia" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Academia de Delanteros Eudalio Arriaga" />
+    <meta name="rating" content="general" />
+    <link rel="canonical" href={`${siteUrl}/`} />
+
+    <!-- ── Geo (Colombia) ── -->
+    <meta name="geo.region" content="CO" />
+    <meta name="geo.placename" content="Colombia" />
+    <meta http-equiv="Content-Language" content="es" />
+
+    <!-- ── Open Graph / Facebook ── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={`${siteUrl}/`} />
+    <meta property="og:title" content="Academia de Delanteros Eudalio Arriaga | Escuela de Goleadores en Colombia" />
+    <meta property="og:description" content="Escuela especializada en delanteros, extremos y segundas puntas en Colombia. Aprende a definir y únete a la élite goleadora." />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:site_name" content="Academia de Delanteros Eudalio Arriaga" />
+
+    <!-- ── Twitter Card ── -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Academia de Delanteros Eudalio Arriaga | Escuela de Goleadores en Colombia" />
+    <meta name="twitter:description" content="Escuela especializada en delanteros, extremos y segundas puntas en Colombia. Aprende a definir y únete a la élite goleadora." />
+
+    <!-- ── Tema e Iconos ── -->
+    <meta name="theme-color" content="#060a14" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <!-- ── Fuentes ── -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- ── JSON-LD Datos Estructurados ── -->
+    <script type="application/ld+json" set:html={JSON.stringify(schemaOrg)} />
+  </head>
+  <body class="min-h-screen" style="background-color:#080d1a; font-family:'Inter',sans-serif;">
+
+    <!-- ===== HERO ===== -->
+    <header class="relative overflow-hidden" style="background: linear-gradient(180deg,#060a14 0%,#0a1224 60%,#080d1a 100%);">
+      <!-- Decorative lines -->
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#f5c518,transparent);"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#06b6d4 40%,transparent);"></div>
+      </div>
+
+      <div class="max-w-3xl mx-auto px-4 py-16 text-center">
+        <h1 style="font-family:'Bebas Neue',sans-serif; font-size:clamp(3rem,12vw,5.5rem); line-height:1; color:#ffffff; letter-spacing:.04em;">
+          <span class="block tracking-[0.3em] text-xs font-semibold mb-3" style="color:#f5c518; font-family:'Bebas Neue',sans-serif; font-size:clamp(0.65rem,2vw,0.75rem); letter-spacing:.35em;">
+            ACADEMIA DE DELANTEROS
+          </span>
+          EUDALIO&nbsp;<span style="color:#06b6d4;">ARRIAGA</span>
+        </h1>
+
+        <p class="mt-2 text-sm italic" style="color:#94a3b8;">"EL COJO"</p>
+
+        <div class="inline-block mt-6 px-6 py-3 border-2" style="border-color:#f5c518;">
+          <span style="font-family:'Bebas Neue',sans-serif; font-size:clamp(1rem,4vw,1.35rem); color:#ffffff; letter-spacing:.15em;">
+            DONDE TE ENSEÑAMOS A&nbsp;<span style="color:#f5c518;">DEFINIR</span>
+          </span>
+        </div>
+
+        <div class="mt-14">
+          <h2 class="font-black uppercase mb-3" style="font-family:'Bebas Neue',sans-serif; font-size:clamp(1.6rem,6vw,2.5rem); color:#ffffff; letter-spacing:.05em;">
+            INICIA TU CAMINO GOLEADOR
+          </h2>
+          <p class="text-sm leading-relaxed max-w-md mx-auto" style="color:#94a3b8;">
+            Completa tu perfil técnico para unirte a la élite.<br />Evaluaremos tu instinto en el área.
+          </p>
+        </div>
+
+        <!-- Scroll cue -->
+        <div class="mt-10 flex justify-center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="color:#06b6d4;animation:bounce 1.6s infinite;">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== FORM ===== -->
+    <main class="max-w-2xl mx-auto px-4 py-12">
+      <form id="form-academia" novalidate aria-label="Formulario de inscripción a la Academia de Delanteros Eudalio Arriaga">
+
+        <!-- ── SECTION 1: Datos Personales ── -->
+        <section class="rounded-2xl p-6 sm:p-8 mb-6" style="background:#0d1628;border:1px solid #1e3a5f;">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="flex items-center justify-center w-9 h-9 rounded-full text-sm font-bold" style="background:#f5c518;color:#080d1a;">1</span>
+            <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.35rem; letter-spacing:.1em; color:#ffffff;">DATOS PERSONALES</h3>
+          </div>
+
+          <div class="grid gap-5">
+            <!-- Nombre -->
+            <div>
+              <label class="field-label" for="nombre">NOMBRE COMPLETO <span style="color:#06b6d4;">*</span></label>
+              <input class="field-input" id="nombre" name="nombre" type="text" placeholder="Ej. Radamel Falcao García" required />
+              <span class="field-error" id="error-nombre"></span>
+            </div>
+
+            <!-- Edad + WhatsApp -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="field-label" for="edad">EDAD <span style="color:#06b6d4;">*</span></label>
+                <input class="field-input" id="edad" name="edad" type="number" min="8" max="40" placeholder="Ej. 16" required />
+                <span class="field-error" id="error-edad"></span>
+              </div>
+              <div>
+                <label class="field-label" for="whatsapp">WHATSAPP <span style="color:#06b6d4;">*</span></label>
+                <input class="field-input" id="whatsapp" name="whatsapp" type="tel" placeholder="+57 300 000 0000" required />
+                <span class="field-error" id="error-whatsapp"></span>
+              </div>
+            </div>
+
+            <!-- Ubicación -->
+            <div>
+              <label class="field-label" for="ubicacion">UBICACIÓN (BARRIO/CIUDAD) <span style="color:#06b6d4;">*</span></label>
+              <input class="field-input" id="ubicacion" name="ubicacion" type="text" placeholder="Ej. Medellín, Antioquia" required />
+              <span class="field-error" id="error-ubicacion"></span>
+            </div>
+
+            <!-- Acudiente -->
+            <div>
+              <label class="field-label" for="acudiente">NOMBRE DEL ACUDIENTE <span class="text-xs normal-case font-normal" style="color:#64748b;">(Si es menor de edad)</span></label>
+              <input class="field-input" id="acudiente" name="acudiente" type="text" placeholder="Nombre completo del responsable" />
+            </div>
+          </div>
+        </section>
+
+        <!-- ── SECTION 2: Perfil Técnico ── -->
+        <section class="rounded-2xl p-6 sm:p-8 mb-6" style="background:#0d1628;border:1px solid #1e3a5f;">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="flex items-center justify-center w-9 h-9 rounded-full text-sm font-bold" style="background:#06b6d4;color:#080d1a;">2</span>
+            <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.35rem; letter-spacing:.1em; color:#ffffff;">PERFIL TÉCNICO</h3>
+          </div>
+
+          <div class="grid gap-6">
+
+            <!-- Posición -->
+            <div>
+              <label class="field-label mb-3 block">POSICIÓN EN LA CANCHA <span style="color:#06b6d4;">*</span></label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="posiciones">
+                <label class="pos-card">
+                  <input type="radio" name="posicion" value="9" required class="sr-only" />
+                  <span class="pos-num">#9</span>
+                  <span class="pos-name">Delantero Centro</span>
+                </label>
+                <label class="pos-card">
+                  <input type="radio" name="posicion" value="11-7" class="sr-only" />
+                  <span class="pos-num">#11 / #7</span>
+                  <span class="pos-name">Extremo</span>
+                </label>
+                <label class="pos-card">
+                  <input type="radio" name="posicion" value="10" class="sr-only" />
+                  <span class="pos-num">#10</span>
+                  <span class="pos-name">Segundo Punta</span>
+                </label>
+              </div>
+              <span class="field-error" id="error-posicion"></span>
+            </div>
+
+            <!-- Pierna hábil -->
+            <div>
+              <label class="field-label mb-3 block">PIERNA HÁBIL <span style="color:#06b6d4;">*</span></label>
+              <div class="flex flex-wrap gap-3" id="piernas">
+                <label class="toggle-btn">
+                  <input type="radio" name="pierna" value="diestro" required class="sr-only" />
+                  <span>Diestro</span>
+                </label>
+                <label class="toggle-btn">
+                  <input type="radio" name="pierna" value="zurdo" class="sr-only" />
+                  <span>Zurdo</span>
+                </label>
+                <label class="toggle-btn">
+                  <input type="radio" name="pierna" value="ambos" class="sr-only" />
+                  <span>Ambos</span>
+                </label>
+              </div>
+              <span class="field-error" id="error-pierna"></span>
+            </div>
+
+            <!-- Estatura + Peso -->
+            <div class="grid grid-cols-2 gap-5">
+              <div>
+                <label class="field-label" for="estatura">ESTATURA (CM)</label>
+                <input class="field-input" id="estatura" name="estatura" type="number" min="100" max="220" placeholder="Ej. 175" />
+              </div>
+              <div>
+                <label class="field-label" for="peso">PESO (KG)</label>
+                <input class="field-input" id="peso" name="peso" type="number" min="30" max="150" placeholder="Ej. 70" />
+                <span class="field-error" id="error-peso"></span>
+              </div>
+            </div>
+
+            <!-- Tu mayor virtud -->
+            <div>
+              <label class="field-label mb-3 block">TU MAYOR VIRTUD EN LA CANCHA <span style="color:#06b6d4;">*</span></label>
+              <div class="virtud-dropdown" id="virtud-dropdown">
+                <button type="button" class="virtud-trigger" id="virtud-trigger" aria-haspopup="listbox" aria-expanded="false">
+                  <span id="virtud-label">Selecciona tu superpoder...</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" id="virtud-arrow">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <ul class="virtud-options" id="virtud-options" role="listbox" aria-label="Tu mayor virtud en la cancha" hidden>
+                  {[
+                    { value: "definicion-remate",           label: "Definición / Remate" },
+                    { value: "velocidad-desborde",          label: "Velocidad / Desborde" },
+                    { value: "juego-aereo-cabezazo",        label: "Juego Aéreo / Cabezazo" },
+                    { value: "potencia-fisica-aguante",     label: "Potencia Física / Aguante" },
+                    { value: "posicionamiento-movimiento",  label: "Posicionamiento / Movimiento sin balón" },
+                  ].map(opt => (
+                    <li role="option" class="virtud-option" data-value={opt.value}>
+                      <label class="virtud-option-label">
+                        <input type="radio" name="virtud" value={opt.value} required class="sr-only" />
+                        <span>{opt.label}</span>
+                        <span class="virtud-radio-dot" aria-hidden="true"></span>
+                      </label>
+                    </li>
+                  ))}
+                </ul>
+                <!-- hidden native input so validation works -->
+                <input type="hidden" name="virtud_selected" id="virtud-hidden" />
+              </div>
+              <span class="field-error" id="error-virtud"></span>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ── SECTION 3: Historia & Mentalidad ── -->
+        <section class="rounded-2xl p-6 sm:p-8 mb-8" style="background:#0d1628;border:1px solid #1e3a5f;border-left:3px solid #e53935;">
+          <div class="flex items-center gap-3 mb-6">
+            <span style="font-size:1.4rem; line-height:1;">🥾</span>
+            <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.35rem; letter-spacing:.1em; color:#ffffff;">3. HISTORIA &amp; MENTALIDAD</h3>
+          </div>
+
+          <div class="grid gap-5">
+
+            <!-- Clubes/Escuelas -->
+            <div>
+              <label class="field-label" for="clubes">CLUBES/ESCUELAS ANTERIORES</label>
+              <textarea class="field-input" id="clubes" name="clubes" rows="2" placeholder="¿Dónde has jugado antes? (Opcional)" style="resize:vertical;"></textarea>
+            </div>
+
+            <!-- Torneos -->
+            <div>
+              <label class="field-label" for="torneos">TORNEOS IMPORTANTES JUGADOS</label>
+              <textarea class="field-input" id="torneos" name="torneos" rows="2" placeholder="Ligas, copas, intercolegiados... (Opcional)" style="resize:vertical;"></textarea>
+            </div>
+
+            <!-- Referente profesional -->
+            <div>
+              <label class="field-label" for="referente">
+                <span style="color:#f5c518;">★</span> REFERENTE PROFESIONAL
+              </label>
+              <input class="field-input" id="referente" name="referente" type="text" placeholder="¿A qué jugador admiras/imitas? Ej. Ronaldo Nazário" />
+            </div>
+
+            <!-- Objetivo -->
+            <div>
+              <label class="field-label" for="objetivo">
+                <span style="color:#06b6d4;">◎</span> OBJETIVO EN LA ACADEMIA <span style="color:#06b6d4;">*</span>
+              </label>
+              <textarea class="field-input" id="objetivo" name="objetivo" rows="3" placeholder="¿Qué buscas lograr con nosotros?" required style="resize:vertical;"></textarea>
+              <span class="field-error" id="error-objetivo"></span>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Submit -->
+        <button type="submit" id="btn-submit" class="cursor-pointer w-full py-4 rounded-xl font-bold uppercase transition-all flex items-center justify-center gap-3" style="background:#06b6d4;color:#080d1a;font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:.18em;">
+          ¡QUIERO DEFINIR COMO UN PRO! ⚽
+        </button>
+
+        <p class="text-center text-xs mt-4" style="color:#475569;">
+          Al enviar aceptas que el equipo de la Academia te contacte por WhatsApp para evaluar tu inscripción.
+        </p>
+
+      </form>
+
+      <!-- Success message (hidden by default) -->
+      <div id="success-msg" class="hidden text-center py-16">
+        <div class="text-5xl mb-4">⚽</div>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:#f5c518; letter-spacing:.1em;">¡PERFIL LISTO!</h2>
+        <p class="mt-2" style="color:#94a3b8;">Se abrió WhatsApp con tu información lista para enviar.<br />Solo dale <strong style="color:#25d366;">Enviar</strong> en el chat y el equipo de la Academia te contactará pronto.</p>
+      </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="text-center py-8 text-xs" style="color:#334155;border-top:1px solid #1e3a5f;">
+      <address class="not-italic mb-1">
+        <strong>Academia de Delanteros Eudalio Arriaga</strong> &mdash; Colombia
+      </address>
+      <p>© 2026 Academia de Delanteros Eudalio Arriaga — Todos los derechos reservados.</p>
+    </footer>
+
+  </body>
+</html>
+
+<style is:global>
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(6px); }
+  }
+
+  /* ── field label ── */
+  .field-label {
+    display: block;
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    color: #94a3b8;
+    margin-bottom: .45rem;
+  }
+
+  /* ── text/number/tel/select/textarea inputs ── */
+  .field-input {
+    width: 100%;
+    background: #060a14;
+    border: 1px solid #1e3a5f;
+    border-radius: .625rem;
+    padding: .75rem 1rem;
+    color: #e2e8f0;
+    font-size: .9rem;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .field-input::placeholder { color: #334155; }
+  .field-input:focus {
+    border-color: #06b6d4;
+    box-shadow: 0 0 0 3px rgba(6,182,212,.15);
+  }
+  select.field-input option { background: #0d1628; }
+
+  /* ── position card ── */
+  .pos-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .3rem;
+    padding: 1rem .75rem;
+    border: 1.5px solid #1e3a5f;
+    border-radius: .75rem;
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+    text-align: center;
+  }
+  .pos-card:hover { border-color: #3a6fa8; }
+  .pos-card:has(input:checked) {
+    border-color: #06b6d4;
+    background: rgba(6,182,212,.08);
+  }
+  .pos-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: .06em;
+    color: #f5c518;
+  }
+  .pos-name {
+    font-size: .75rem;
+    color: #94a3b8;
+    font-weight: 500;
+  }
+
+  /* ── toggle button ── */
+  .toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .55rem 1.4rem;
+    border: 1.5px solid #1e3a5f;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: .85rem;
+    font-weight: 600;
+    color: #94a3b8;
+    transition: border-color .2s, color .2s, background .2s;
+  }
+  .toggle-btn:hover { border-color: #3a6fa8; color: #e2e8f0; }
+  .toggle-btn:has(input:checked) {
+    border-color: #06b6d4;
+    color: #06b6d4;
+    background: rgba(6,182,212,.1);
+  }
+
+  /* ── virtud dropdown ── */
+  .virtud-dropdown {
+    position: relative;
+  }
+  .virtud-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    background: #060a14;
+    border: 1px solid #1e3a5f;
+    border-radius: .625rem;
+    padding: .75rem 1rem;
+    color: #334155;
+    font-size: .9rem;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: border-color .2s, box-shadow .2s;
+    text-align: left;
+  }
+  .virtud-trigger:hover { border-color: #3a6fa8; }
+  .virtud-trigger[aria-expanded="true"] {
+    border-color: #06b6d4;
+    box-shadow: 0 0 0 3px rgba(6,182,212,.15);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  .virtud-trigger[aria-expanded="true"] #virtud-arrow {
+    transform: rotate(180deg);
+  }
+  .virtud-trigger.has-value { color: #e2e8f0; }
+  #virtud-arrow { flex-shrink: 0; color: #64748b; transition: transform .2s; }
+  .virtud-options {
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    z-index: 50;
+    background: #0d1628;
+    border: 1px solid #06b6d4;
+    border-top: none;
+    border-bottom-left-radius: .625rem;
+    border-bottom-right-radius: .625rem;
+    list-style: none;
+    margin: 0; padding: .25rem 0;
+    box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  }
+  .virtud-option {
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .virtud-option:hover { background: rgba(6,182,212,.07); }
+  .virtud-option.selected { background: rgba(6,182,212,.12); }
+  .virtud-option-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .75rem 1rem;
+    font-size: .875rem;
+    color: #94a3b8;
+    cursor: pointer;
+    gap: .75rem;
+  }
+  .virtud-option.selected .virtud-option-label { color: #e2e8f0; }
+  .virtud-radio-dot {
+    flex-shrink: 0;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    border: 1.5px solid #1e3a5f;
+    transition: border-color .2s, background .2s;
+  }
+  .virtud-option.selected .virtud-radio-dot {
+    border-color: #06b6d4;
+    background: #06b6d4;
+    box-shadow: inset 0 0 0 3px #0d1628;
+  }
+
+  /* ── field error ── */
+  .field-error {
+    display: block;
+    font-size: .68rem;
+    font-weight: 600;
+    color: #e53935;
+    margin-top: .35rem;
+    min-height: 1rem;
+    letter-spacing: .04em;
+  }
+  .input-error {
+    border-color: #e53935 !important;
+    box-shadow: 0 0 0 3px rgba(229,57,53,.15) !important;
+  }
+
+  /* ── submit button hover ── */
+  #btn-submit:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 28px rgba(6,182,212,.45);
+  }
+  #btn-submit:active { transform: translateY(0); }
+</style>
+
+<script>
+  import { z } from 'zod';
+
+  // ── Zod schema ──
+  const schema = z.object({
+    nombre:   z.string().min(2, 'El nombre completo es requerido'),
+    edad:     z.coerce
+                .number({ error: 'La edad es requerida' })
+                .min(8,  'La edad mínima es 8 años')
+                .max(40, 'La edad máxima es 40 años'),
+    whatsapp: z.string().min(7, 'El número de WhatsApp es requerido'),
+    ubicacion:z.string().min(2, 'La ubicación es requerida'),
+    posicion: z.preprocess(val => val ?? '', z.string().min(1, 'Selecciona tu posición en la cancha')),
+    pierna:   z.preprocess(val => val ?? '', z.string().min(1, 'Selecciona tu pierna hábil')),
+    virtud:   z.string().min(1, 'Selecciona tu mayor virtud en la cancha'),
+    objetivo: z.string().min(5, 'Describe tu objetivo en la academia (mínimo 5 caracteres)'),
+    peso:     z.preprocess(
+                val => (val === '' || val == null) ? undefined : Number(val),
+                z.number()
+                  .min(30,  'El peso mínimo es 30 kg')
+                  .max(150, 'El peso máximo es 150 kg')
+                  .optional()
+              ),
+  });
+
+  type FieldKey = keyof z.infer<typeof schema>;
+
+  // ── helpers ──
+  function setError(id: FieldKey, msg: string) {
+    const span = document.getElementById(`error-${id}`);
+    if (span) span.textContent = msg;
+    // Mark the associated input/trigger
+    const el = document.getElementById(id === 'virtud' ? 'virtud-trigger' : id);
+    el?.classList.add('input-error');
+  }
+
+  function clearError(id: FieldKey) {
+    const span = document.getElementById(`error-${id}`);
+    if (span) span.textContent = '';
+    const el = document.getElementById(id === 'virtud' ? 'virtud-trigger' : id);
+    el?.classList.remove('input-error');
+  }
+
+  function clearAllErrors() {
+    (['nombre','edad','whatsapp','ubicacion','posicion','pierna','virtud','objetivo','peso'] as FieldKey[])
+      .forEach(clearError);
+    // Also clear radio group containers
+    document.getElementById('posiciones')?.classList.remove('input-error');
+    document.getElementById('piernas')?.classList.remove('input-error');
+  }
+
+  // ── Virtud dropdown ──
+  const virtudDropdown  = document.getElementById('virtud-dropdown') as HTMLDivElement;
+  const virtudTrigger   = document.getElementById('virtud-trigger')  as HTMLButtonElement;
+  const virtudLabelEl   = document.getElementById('virtud-label')    as HTMLSpanElement;
+  const virtudOptions   = document.getElementById('virtud-options')  as HTMLUListElement;
+  const virtudHidden    = document.getElementById('virtud-hidden')   as HTMLInputElement;
+
+  function closeVirtud() {
+    virtudOptions.hidden = true;
+    virtudTrigger.setAttribute('aria-expanded', 'false');
+  }
+
+  virtudTrigger.addEventListener('click', () => {
+    const open = virtudTrigger.getAttribute('aria-expanded') === 'true';
+    if (open) { closeVirtud(); } else {
+      virtudOptions.hidden = false;
+      virtudTrigger.setAttribute('aria-expanded', 'true');
+    }
+  });
+
+  virtudOptions.addEventListener('click', (e) => {
+    const li = (e.target as HTMLElement).closest('.virtud-option') as HTMLLIElement | null;
+    if (!li) return;
+    const radio = li.querySelector('input[type="radio"]') as HTMLInputElement;
+    radio.checked = true;
+    virtudHidden.value = radio.value;
+    virtudLabelEl.textContent = li.querySelector('span:first-of-type')!.textContent;
+    virtudTrigger.classList.add('has-value');
+    virtudOptions.querySelectorAll('.virtud-option').forEach(opt => opt.classList.remove('selected'));
+    li.classList.add('selected');
+    closeVirtud();
+    clearError('virtud');
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!virtudDropdown.contains(e.target as Node)) closeVirtud();
+  });
+
+  // ── Bloquear "e", "+", "-" en campos numéricos ──
+  document.querySelectorAll<HTMLInputElement>('input[type="number"]').forEach(input => {
+    input.addEventListener('keydown', (e: KeyboardEvent) => {
+      if (['e', 'E', '+', '-'].includes(e.key)) e.preventDefault();
+    });
+  });
+
+  // ── Bloquear números en campos de sólo texto (nombres / referente) ──
+  (['nombre', 'acudiente', 'referente'] as const).forEach(id => {
+    const el = document.getElementById(id) as HTMLInputElement | null;
+    if (!el) return;
+    el.addEventListener('keydown', (e: KeyboardEvent) => {
+      if (/\d/.test(e.key)) e.preventDefault();
+    });
+    el.addEventListener('input', () => {
+      el.value = el.value.replace(/\d/g, '');
+      if (id === 'nombre') clearError('nombre');
+    });
+  });
+
+  // ── Clear errors on input ──
+  (['edad','whatsapp','ubicacion','objetivo','peso'] as FieldKey[]).forEach(id => {
+    document.getElementById(id)?.addEventListener('input', () => clearError(id));
+  });
+  document.querySelectorAll('input[name="posicion"]').forEach(r =>
+    r.addEventListener('change', () => clearError('posicion'))
+  );
+  document.querySelectorAll('input[name="pierna"]').forEach(r =>
+    r.addEventListener('change', () => clearError('pierna'))
+  );
+
+  // ── Form submit ──
+  const form       = document.getElementById('form-academia') as HTMLFormElement;
+  const successMsg = document.getElementById('success-msg')   as HTMLDivElement;
+  const btnSubmit  = document.getElementById('btn-submit')    as HTMLButtonElement;
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    clearAllErrors();
+
+    const data = new FormData(form);
+
+    const raw = {
+      nombre:    (data.get('nombre')   as string)?.trim(),
+      edad:      data.get('edad'),
+      whatsapp:  (data.get('whatsapp') as string)?.trim(),
+      ubicacion: (data.get('ubicacion') as string)?.trim(),
+      posicion:  data.get('posicion'),
+      pierna:    data.get('pierna'),
+      virtud:    virtudHidden.value,
+      objetivo:  (data.get('objetivo') as string)?.trim(),
+      peso:      data.get('peso'),
+    };
+
+    const result = schema.safeParse(raw);
+
+    if (!result.success) {
+      const errors = result.error.flatten().fieldErrors;
+      let firstErrorId: string | null = null;
+
+      (Object.keys(errors) as FieldKey[]).forEach(key => {
+        const msg = errors[key]?.[0];
+        if (msg) {
+          setError(key, msg);
+          if (!firstErrorId) firstErrorId = key;
+        }
+      });
+
+      // Scroll to first error
+      if (firstErrorId) {
+        const el = document.getElementById(
+          firstErrorId === 'virtud' ? 'virtud-trigger' : firstErrorId
+        );
+        el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el?.focus();
+      }
+      return;
+    }
+
+    // ── Label maps ──
+    const posLabels: Record<string, string> = {
+      '9':    'Delantero Centro (#9)',
+      '11-7': 'Extremo (#11 / #7)',
+      '10':   'Segundo Punta (#10)',
+    };
+    const virtudLabels: Record<string, string> = {
+      'definicion-remate':          'Definición / Remate',
+      'velocidad-desborde':         'Velocidad / Desborde',
+      'juego-aereo-cabezazo':       'Juego Aéreo / Cabezazo',
+      'potencia-fisica-aguante':    'Potencia Física / Aguante',
+      'posicionamiento-movimiento': 'Posicionamiento / Movimiento sin balón',
+    };
+
+    const d         = result.data;
+    const acudiente = (data.get('acudiente') as string)?.trim() || '—';
+    const estatura  = (data.get('estatura')  as string)?.trim();
+    const peso      = (data.get('peso')      as string)?.trim();
+    const clubes    = (data.get('clubes')    as string)?.trim()    || '—';
+    const torneos   = (data.get('torneos')   as string)?.trim()    || '—';
+    const referente = (data.get('referente') as string)?.trim()    || '—';
+    const pierna    = d.pierna.charAt(0).toUpperCase() + d.pierna.slice(1);
+
+    const msg = [
+      '🏟️ *ACADEMIA DE DELANTEROS EUDALIO ARRIAGA*',
+      '📋 *NUEVA INSCRIPCIÓN*',
+      '',
+      '👤 *DATOS PERSONALES*',
+      `• Nombre: ${d.nombre}`,
+      `• Edad: ${d.edad} años`,
+      `• WhatsApp: ${d.whatsapp}`,
+      `• Ubicación: ${d.ubicacion}`,
+      `• Acudiente: ${acudiente}`,
+      '',
+      '⚽ *PERFIL TÉCNICO*',
+      `• Posición: ${posLabels[d.posicion] ?? d.posicion}`,
+      `• Pierna hábil: ${pierna}`,
+      `• Estatura: ${estatura ? estatura + ' cm' : '—'}`,
+      `• Peso: ${peso ? peso + ' kg' : '—'}`,
+      `• Mayor virtud: ${virtudLabels[d.virtud] ?? d.virtud}`,
+      '',
+      '📖 *HISTORIA & MENTALIDAD*',
+      `• Clubes/Escuelas anteriores: ${clubes}`,
+      `• Torneos jugados: ${torneos}`,
+      `• Referente profesional: ${referente}`,
+      `• Objetivo en la academia: ${d.objetivo}`,
+    ].join('\n');
+
+    // ⚠️ Reemplaza con el número de WhatsApp de la academia (formato internacional sin + ni espacios)
+    // Ejemplo Colombia: 573001234567
+    const WHATSAPP_ACADEMIA = '573507803082';
+    const waUrl = `https://wa.me/${WHATSAPP_ACADEMIA}?text=${encodeURIComponent(msg)}`;
+
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+    form.classList.add('hidden');
+    successMsg.classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
